@@ -1,0 +1,143 @@
+/* Custom Styles for Gold Photography */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-gold-light: #FCF6BA;
+  --color-gold-main: #D4AF37;
+  --color-gold-dark: #AA771C;
+  --color-accent: #D4AF37;
+  --color-accent-rgb: 212, 175, 55;
+  --bg-dark: #0E131F;
+  --bg-card: rgba(20, 27, 45, 0.75);
+  --gold-gradient: linear-gradient(135deg, #BF953F 0%, #FCF6BA 30%, #B38728 60%, #FBF5B7 80%, #AA771C 100%);
+  --button-gradient: linear-gradient(135deg, #F3C649 0%, #D4AF37 50%, #AA820A 100%);
+}
+
+/* Theme Presets via HTML attributes */
+[data-theme="emerald"] {
+  --color-gold-light: #B7E4C7;
+  --color-gold-main: #52B788;
+  --color-gold-dark: #1B4332;
+  --color-accent: #52B788;
+  --color-accent-rgb: 82, 183, 136;
+  --bg-dark: #091A17;
+  --bg-card: rgba(15, 38, 33, 0.8);
+  --gold-gradient: linear-gradient(135deg, #2D6A4F 0%, #D4AF37 35%, #74C69D 70%, #52B788 100%);
+  --button-gradient: linear-gradient(135deg, #74C69D 0%, #52B788 50%, #2D6A4F 100%);
+}
+
+[data-theme="sapphire"] {
+  --color-gold-light: #BAE6FD;
+  --color-gold-main: #38BDF8;
+  --color-gold-dark: #0369A1;
+  --color-accent: #38BDF8;
+  --color-accent-rgb: 56, 189, 248;
+  --bg-dark: #0B172E;
+  --bg-card: rgba(18, 35, 66, 0.8);
+  --gold-gradient: linear-gradient(135deg, #0284C7 0%, #38BDF8 35%, #F0F9FF 70%, #0369A1 100%);
+  --button-gradient: linear-gradient(135deg, #38BDF8 0%, #0284C7 50%, #0369A1 100%);
+}
+
+[data-theme="rosegold"] {
+  --color-gold-light: #FBCFE8;
+  --color-gold-main: #F472B6;
+  --color-gold-dark: #9D174D;
+  --color-accent: #F472B6;
+  --color-accent-rgb: 244, 114, 182;
+  --bg-dark: #180C14;
+  --bg-card: rgba(38, 18, 30, 0.8);
+  --gold-gradient: linear-gradient(135deg, #E11D48 0%, #F472B6 35%, #FDE047 70%, #BE123C 100%);
+  --button-gradient: linear-gradient(135deg, #F472B6 0%, #E11D48 50%, #9D174D 100%);
+}
+
+[data-theme="platinum"] {
+  --color-gold-light: #F8FAFC;
+  --color-gold-main: #E2E8F0;
+  --color-gold-dark: #475569;
+  --color-accent: #E2E8F0;
+  --color-accent-rgb: 226, 232, 240;
+  --bg-dark: #0F172A;
+  --bg-card: rgba(30, 41, 59, 0.8);
+  --gold-gradient: linear-gradient(135deg, #94A3B8 0%, #F8FAFC 35%, #CBD5E1 70%, #64748B 100%);
+  --button-gradient: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 50%, #94A3B8 100%);
+}
+
+/* Base Body Styles */
+body {
+  background-color: var(--bg-dark);
+  transition: background-color 0.5s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #26334D;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Dynamic Gold Text Gradient */
+.gold-text-gradient {
+  background: var(--gold-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism Card */
+.glass-panel {
+  background: var(--bg-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(var(--color-accent-rgb), 0.2);
+  transition: all 0.4s ease;
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  border-color: rgba(var(--color-accent-rgb), 0.5);
+  box-shadow: 0 10px 30px -10px rgba(var(--color-accent-rgb), 0.3);
+  transform: translateY(-4px);
+}
+
+/* Dynamic Button Gradient */
+.btn-gold-gradient {
+  background: var(--button-gradient);
+  transition: all 0.3s ease;
+}
+
+/* Glowing Gold Effects */
+.glow-gold {
+  box-shadow: 0 0 25px rgba(var(--color-accent-rgb), 0.3);
+}
+
+.glow-gold-hover:hover {
+  box-shadow: 0 0 35px rgba(var(--color-accent-rgb), 0.5);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes pulseGold {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.05); }
+}
+
+.pulse-gold {
+  animation: pulseGold 4s infinite ease-in-out;
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Gold Photography | Luxury Wedding, Portrait & Event Photography</title>
+  <meta name="title" content="Gold Photography | Luxury Wedding, Portrait & Event Photography" />
+  <meta name="description" content="Gold Photography delivers breathtaking wedding, portrait, editorial, and event photography. Capture timeless moments in stunning high resolution." />
+  <meta name="keywords" content="Gold Photography, Luxury Wedding Photographer, Portrait Photography, Event Photographer, Commercial Photography, Fine Art Photography, Photo Shoot Booking" />
+  <meta name="author" content="Gold Photography" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://goldphotography.com/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://goldphotography.com/" />
+  <meta property="og:title" content="Gold Photography | Timeless Luxury Photography" />
+  <meta property="og:description" content="Capture your life's most golden moments with award-winning luxury wedding, portrait, and event photography." />
+  <meta property="og:image" content="images/hero_wedding.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://goldphotography.com/" />
+  <meta property="twitter:title" content="Gold Photography | Luxury Photography Services" />
+  <meta property="twitter:description" content="Award-winning wedding, portrait, and commercial photography. Book your exclusive photography session today." />
+  <meta property="twitter:image" content="images/hero_wedding.png" />
+
+  <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              400: '#F3C649',
+              500: '#D4AF37',
+              600: '#AA820A',
+              700: '#856404',
+            },
+            dark: {
+              900: '#0E131F',
+              800: '#141B2D',
+              700: '#1C263E',
+              600: '#2A3756',
+            }
+          },
+          fontFamily: {
+            serif: ['Cinzel', 'Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- React 18 & Babel Standalone -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Structured Data JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Gold Photography",
+    "image": "https://goldphotography.com/images/hero_wedding.png",
+    "@id": "https://goldphotography.com/#organization",
+    "url": "https://goldphotography.com/",
+    "telephone": "+1-800-555-GOLD",
+    "priceRange": "$$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "100 Luxury Avenue, Suite 500",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10001",
+      "addressCountry": "US"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "184"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="/src/index.css" />
+</head>
+<body class="bg-[#0E131F] text-gray-100 font-sans selection:bg-gold-500 selection:text-black antialiased overflow-x-hidden">
+  <div id="root"></div>
+
+  <!-- Component Scripts in Order -->
+  <script type="text/babel" src="/src/components/Navbar.jsx"></script>
+  <script type="text/babel" src="/src/components/Hero.jsx"></script>
+  <script type="text/babel" src="/src/components/Portfolio.jsx"></script>
+  <script type="text/babel" src="/src/components/ServicesPricing.jsx"></script>
+  <script type="text/babel" src="/src/components/About.jsx"></script>
+  <script type="text/babel" src="/src/components/Testimonials.jsx"></script>
+  <script type="text/babel" src="/src/components/FAQ.jsx"></script>
+  <script type="text/babel" src="/src/components/ThemeCustomizer.jsx"></script>
+  <script type="text/babel" src="/src/components/ContactModal.jsx"></script>
+  <script type="text/babel" src="/src/components/Footer.jsx"></script>
+  <script type="text/babel" src="/src/App.jsx"></script>
+</body>
+</html>

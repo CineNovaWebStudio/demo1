@@ -1,0 +1,12 @@
+{
+  "name": "gold-photography",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gold Photography - Luxury Wedding, Portrait & Event Photography React Website",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "python -m http.server 3000",
+    "serve": "npx serve",
+    "build": "echo 'Static site ready for deployment'"
+  }
+}
